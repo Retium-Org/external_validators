@@ -1,0 +1,9 @@
+# Private keys - NEVER commit
+identity/
+*.sk
+
+# Node runtime data
+data/
+
+# Log files
+logs/

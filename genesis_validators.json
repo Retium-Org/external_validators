@@ -1,0 +1,298 @@
+[
+  {
+    "id": "retec61299f32a23e3bf5900075ccb423a2abf4d0d5461687d2e15f336352602760ae5ae",
+    "key_root": "fff5dd4029f2ad0183d3b0a96f31cac042a6bcd026825dd68fb0623931eac24f",
+    "name": "Worker-4",
+    "role": "Worker",
+    "stake": 3000
+  },
+  {
+    "id": "retef5b44014dd58d7c856778a0364b3506e8b836dc2f3b7398b4f686ec2dca6a2bfc80e",
+    "key_root": "d0daf041d61e31488e527cdfa4c3653a1001ab398639b63d36e8d566b0237b3e",
+    "name": "Worker-3",
+    "role": "Worker",
+    "stake": 3000
+  },
+  {
+    "id": "rete5cbc936faaeff7621f4eeaf98fba843ded1e453a86721ea63753c2ebb17cdd398f19",
+    "key_root": "b08b9883d3e6d54a3ceae0cf8d2878c6abfeb78c0db6bd30cb176e0baeb0c66f",
+    "name": "Worker-2",
+    "role": "Worker",
+    "stake": 3000
+  },
+  {
+    "id": "rete20bfc3ea49d094cbad2b852c947269a1a6e04e41feb885930c6eb1abf6c6f368d66f",
+    "key_root": "cef050dd1770238a2935b69b21dcb2b6fc17a4fe580e5761e70aaaff09d83d15",
+    "name": "Worker-5",
+    "role": "Worker",
+    "stake": 3000
+  },
+  {
+    "id": "rete93aaf507e0ae3ce86bd658db4197550d2b3281ed043d6989f783079a56234269a6e6",
+    "key_root": "4dcac3b9818119673329c3f0bdd31f2f5240a97e083588f9d29637b3117b0ff5",
+    "name": "Worker-10",
+    "role": "Worker",
+    "stake": 3000
+  },
+  {
+    "id": "rete726498d8e7db49dc4bea5e032c5532f5cb0442a1ba588b9efdbc65f3476003b6da48",
+    "key_root": "575b24d350d6629a61cb6aa4eb7082d9604835375dc87f34942d0aa8b35a1589",
+    "name": "Worker-9",
+    "role": "Worker",
+    "stake": 3000
+  },
+  {
+    "id": "retef68a1847705e8b8e070e2ad7a7398b4e1d2f245c52a9d3751f624a4287906b3dd269",
+    "key_root": "ee9584cc652dbc5f42089a2fb5e9256bcabac2b55e01f9e4a36418eb4bd4ddc9",
+    "name": "Worker-7",
+    "role": "Worker",
+    "stake": 3000
+  },
+  {
+    "id": "rete391d8d7a397ed803732a5fad5ed6ef0aa92117dd67d4cba42a6a19d4024ac06e1f01",
+    "key_root": "bcd45b1fde8501aa37d8c2e131971d033d8b86fa26ad583432757691af5fae71",
+    "name": "Worker-6",
+    "role": "Worker",
+    "stake": 3000
+  },
+  {
+    "id": "reteddb67b41de9bb5eff39151a373b57fbac19035686c440e8b15d11cb56b813c6ff3a0",
+    "key_root": "4751b92833821abd0bfe3f76257803f28a566e144920d04ea0f2c7497709c755",
+    "name": "Worker-1",
+    "role": "Worker",
+    "stake": 3000
+  },
+  {
+    "id": "rete828d92c7ee76002822123ba2febd465d3cc092d98399bb4486ff53742c3ee8dfe91a",
+    "key_root": "23147d42c3e7e0227bb4c82303ef0e9a460a11e4fb00ccb51579a4ea324c501f",
+    "name": "Worker-8",
+    "role": "Worker",
+    "stake": 3000
+  },
+  {
+    "id": "rete33517137f81a1aac8c92f2dc65b4b5e6b6d0ab8f0e1ab249a124c8a037947c918846",
+    "key_root": "728df713ac284e270ff55a4401aca82ea191e57814fb33e046ef5364301d05ca",
+    "name": "Suit-3",
+    "role": "Suit",
+    "stake": 3000
+  },
+  {
+    "id": "rete7c55763a728d91edaea1f8ba3b4b33955a258cb87bbe3d02284b64dda27fedfd191a",
+    "key_root": "74b46cd62afb2ba3be8997f071126ee39ab6efa74e7765c7123913c79d3cb922",
+    "name": "Suit-4",
+    "role": "Suit",
+    "stake": 3000
+  },
+  {
+    "id": "reteb22a618ad9147f48a5d7eba09275d5c22db3f44305deeda357f98a1d3709312d4946",
+    "key_root": "6757230d615b9ae32cd252e79b5817f6951d4263d7826cd135cace15dd9f58e2",
+    "name": "Suit-5",
+    "role": "Suit",
+    "stake": 3000
+  },
+  {
+    "id": "rete0606751ff6863b4074871aa9c0f080b80212fba98b296ca3336cec85698a23fe76bd",
+    "key_root": "439d5abcd28bd45320275dff339e90cf41fb34c4d9b784926e25ab5ab125bafc",
+    "name": "Suit-2",
+    "role": "Suit",
+    "stake": 3000
+  },
+  {
+    "id": "retea7b141fbc812909fb875cd8d4d6edea731c7e37eedea8df1921898796c7c28c6991a",
+    "key_root": "aceba73f988252ebfb70b26ac483e92efad1b8c201d0de697536f4f49ed94468",
+    "name": "Suit-10",
+    "role": "Suit",
+    "stake": 3000
+  },
+  {
+    "id": "reteb3b7f26834786550a20e07c2a4eb174ed4fce63a9e17f0071226d8974e2368d35292",
+    "key_root": "a4fe6884ad11fa71343e66e7d57d8edc84d9e3821cd063da693239661411c255",
+    "name": "Suit-7",
+    "role": "Suit",
+    "stake": 3000
+  },
+  {
+    "id": "retedc7f3c0bb391b3dc15851aae5c358124be97b9d19c39ca421882b0e3f7d31a0cb5a8",
+    "key_root": "56d124ba28e00d6bb95dbadfb138a8b56eaf18a68f05de8cfc564783714b10f9",
+    "name": "Suit-9",
+    "role": "Suit",
+    "stake": 3000
+  },
+  {
+    "id": "rete93983e4acbc07d3bb8b6591c84a48fe64b7f577e7e1a9e71c67425c8186860d1640a",
+    "key_root": "ae830bda9d09fec4bdf49576a2bb7f544b910cd6a9a1bc03bb864d8b00fbc7e8",
+    "name": "Suit-8",
+    "role": "Suit",
+    "stake": 3000
+  },
+  {
+    "id": "rete71f3a7c9f93e18f89cb4e9db30a584c7a6fe9fdcd07965e73e0d507bfc7a6fe7d1d5",
+    "key_root": "927ed27b978ae78ce3d39f8b48efe62746a18d0489072c015b097a69ee59b998",
+    "name": "Suit-1",
+    "role": "Suit",
+    "stake": 3000
+  },
+  {
+    "id": "reteb00183f28cae1cf286a87dda4acd26bd399f9217e248ed26b3b1bf01dd3780d5e11f",
+    "key_root": "19f82437f752069dd94967bcc9f105f732ecb29e85eb40916f0532ac28e7809f",
+    "name": "Suit-6",
+    "role": "Suit",
+    "stake": 3000
+  },
+  {
+    "id": "rete7b31b3c74bf6e8b426d9b13877954937e0b287b12e2d320b9935a90c0f878221b348",
+    "key_root": "02940d5eb946529133c4562c213ce2dc35605ba48e84660b382e15280f01f883",
+    "name": "Keeper-10",
+    "role": "Keeper",
+    "stake": 3000,
+    "vrf_lock": "421c07a11986f79e0c6c57f0c9526b5477956602cee1b0c584d011cd73bda3e9"
+  },
+  {
+    "id": "rete57141516374c00fdd1c9bb8517946f3de17aada664950abc416e250d38be760b9ca3",
+    "key_root": "e548d726fa80611b2aa7544587516aba6f1dce0d6c2f0ed257c26537a594f69a",
+    "name": "Keeper-1",
+    "primary": true,
+    "role": "Keeper",
+    "stake": 3000,
+    "vrf_lock": "e87e22c8d927b218bf512477d108e6ce3747261ac86dd30ea9fdeab2154999a9"
+  },
+  {
+    "id": "rete8f653b40e19f6c411ea49c7bbcac9e5f0d261a39a48739dbc81d56958b04e977dca7",
+    "key_root": "ab321197962cfaf41ea61ad5af3410bbcea6b30b1defe2be435a407bbdfa03d7",
+    "name": "Keeper-2",
+    "role": "Keeper",
+    "stake": 3000,
+    "vrf_lock": "d4741d579310e63dab7b59a6700a83844b32a954584dab9686d20b3b4d5ee1b2"
+  },
+  {
+    "id": "retef362acc33d5215dad405edb4e016e8f6c36325d1295984af07524924c5f20f32a008",
+    "key_root": "f815a377c5113b43814b5d32127b348e4509e79448529f3a003109777e31e6fb",
+    "name": "Keeper-3",
+    "role": "Keeper",
+    "stake": 3000,
+    "vrf_lock": "984d84af296dc9b761fdf1db66f7a0458eec92c4bc296eee191b803ac85e6020"
+  },
+  {
+    "id": "retee1ec1516e6a6c2dacb2d717c51f849972cdcef05ae3765304a783078ec4aa203eff7",
+    "key_root": "45bc4e74851d2fd5afa068f913f65e1605f138feef22832f8522b45e9ce61833",
+    "name": "Keeper-4",
+    "role": "Keeper",
+    "stake": 3000,
+    "vrf_lock": "e99fbd6933bb7ebc566cba9eadaf09bd9fb7f2ca5b997fbf94debcff11ba6d7f"
+  },
+  {
+    "id": "retea932e7c83272cd1a56cc79ab7e6455e54b4eeca17e320200f01e6605b4dbbef74c30",
+    "key_root": "729c6a1aa6935bf0797412e57691cc693a7617aa4f5b2e5deb7866c7d5f65e83",
+    "name": "Keeper-5",
+    "role": "Keeper",
+    "stake": 3000,
+    "vrf_lock": "0c99977526afc04c32a29a55ba007d1da5a7a3eb3929042730d9eb48bb1a08fd"
+  },
+  {
+    "id": "rete1eeaaf4d8bb319ad47de4062c07363f2628b1f9bffd126e8c7bca6f878afde3523ab",
+    "key_root": "ff009798bea41244f4b66494addb7756c0ca66f4d4743bb12670de84bbc25ece",
+    "name": "Keeper-6",
+    "role": "Keeper",
+    "stake": 3000,
+    "vrf_lock": "e269c0c92c849a9390532e89108cb18bcc08b36b49fe7428c4dffb8f7994fa52"
+  },
+  {
+    "id": "rete89eeefdc84faa8665717c1ee230d1358b9a02dc55721c113632212de8b331018d576",
+    "key_root": "66052bd928ab7636b9d0a02d7e9139cd972e779ebf7c0584f6f7a67c607dc017",
+    "name": "Keeper-7",
+    "role": "Keeper",
+    "stake": 3000,
+    "vrf_lock": "bbe2048218170adbca64f7ab4e3b144145e1c07a8e7a36974dbe773630ddc98a"
+  },
+  {
+    "id": "rete7fcd6443b67e0bc674160345b6f0211f521b36be6e9c280e29f43aff3dfb925c2234",
+    "key_root": "35e4a39362ffb330810fe00c6de8a033ba2a19f543d1b4efcc310dd9968dd487",
+    "name": "Keeper-8",
+    "role": "Keeper",
+    "stake": 3000,
+    "vrf_lock": "7bcfb5a3c71068e3bc521d6952ded4d4d931dff331e498dbaca3d3af193400b5"
+  },
+  {
+    "id": "retedeef35f2137fa757f9eb2989699172c4ab3dd90883499bdc0f027092e9de8c89627f",
+    "key_root": "f805bf0fee914ac2a81bee8ece052e6966a4e72a1a3a96ba852424b2835b22a2",
+    "name": "Keeper-9",
+    "role": "Keeper",
+    "stake": 3000,
+    "vrf_lock": "ae3a8733e10582b8634944e2baf128d414f4c33723024815481dc457928f3f09"
+  },
+  {
+    "id": "retefb60ca9ea5f76454a81a0b6e4d17d1aa4aa2afc90b17c86b2e6c2dd11a36e78aecde",
+    "key_root": "981d9917d1a37bb2b01254eda76dd3ed7d9a37661d82e4672dcc1e33dc6f8343",
+    "name": "Reader-1",
+    "role": "Reader",
+    "stake": 1
+  },
+  {
+    "id": "rete98e5088bffbdeade3b9c1b19af804c25170c5bc2edc212dcb5ce5da885beee540281",
+    "key_root": "b1b01a3c4937a13cf70f1135376c620f8f47572f9d75baee792b1b3f7ac58e76",
+    "name": "Reader-2",
+    "role": "Reader",
+    "stake": 1
+  },
+  {
+    "id": "rete90d0bf806a12101832fa893e7713ca2d0d8cb5b6c2bb81baabc97284a8e024070e8b",
+    "key_root": "7b8dc5c4eb198f866556a41eaa4a6019897d092c344fdfc62b15539a798e5b78",
+    "name": "Reader-3",
+    "role": "Reader",
+    "stake": 1
+  },
+  {
+    "id": "rete03434fbcf831f130aae3d53ff00328e92274ac1ba28f54eb7b6a2c5a490499896ae7",
+    "key_root": "bbeb8412504bd83cd8353bc8bf9073ec96ba71d28d9a68a6c73932069ffabfac",
+    "name": "Reader-4",
+    "role": "Reader",
+    "stake": 1
+  },
+  {
+    "id": "rete546ffa9f345a487a6072ed4e34f1b604811c116e59a91ca2d505ab91a16f565a2b13",
+    "key_root": "9e31dc7f0227dc560c850571c4c60d92835837905bb392e02cc4e50eba233d51",
+    "name": "Reader-5",
+    "role": "Reader",
+    "stake": 1
+  },
+  {
+    "id": "retea13131844668ebf4cbb8ef9c326fc7d158df782598cd6fb0312f5508951f1c12a366",
+    "key_root": "5575c5e4eb1c171b04c9155dcf6d7fd8b2c10b8f88ddf715cbb9b51e6d978581",
+    "name": "Proxy-1",
+    "rank": 1,
+    "role": "Controller",
+    "stake": 0
+  },
+  {
+    "id": "rete154f74062c61c0364341e5360ec3dccb70c0f551bedf124bb1c5eaa765573c53fca7",
+    "key_root": "d33a746ef6dff1527750c3392c521046fef74544d309030a0cb5ba235370340c",
+    "name": "Proxy-2",
+    "rank": 2,
+    "role": "Controller",
+    "stake": 0
+  },
+  {
+    "id": "retec430643ad9126a3ce9faac09bd440f46c5a5c7066910d1ca0a8d04e0e29c2bf36032",
+    "key_root": "61238c257d1306cac02a1bda852189e23c9d64fc1a25014803ce423f37234563",
+    "name": "Proxy-3",
+    "rank": 3,
+    "role": "Controller",
+    "stake": 0
+  },
+  {
+    "id": "retef5c6e90eb2909b8e2802f872ddaad8aa7402a3f0dc06535ad3586123e76a19ca6b55",
+    "key_root": "dd20979326df086d9a493266f947932cbf3cdc80950eddf737445e80a624c416",
+    "name": "Proxy-4",
+    "rank": 4,
+    "role": "Controller",
+    "stake": 0
+  },
+  {
+    "id": "rete44aa25964a9e553fc90186f22fb50d4be0274b322aa0955db94134a985ccaf11b98f",
+    "key_root": "c58f24df9b0ff3a611d49834f78b5bd9c4f12eb6cc7687aeb909a3a2c9fb8c22",
+    "name": "Proxy-5",
+    "rank": 5,
+    "role": "Controller",
+    "stake": 0
+  }
+]
