@@ -53,7 +53,7 @@ Write-Host ""
 if (-not (Test-Path $NodeBinary)) {
     Write-Host "[ERROR] retium_node.exe not found in $ScriptDir" -ForegroundColor Red
     Write-Host "        Download the official signed binary from:" -ForegroundColor Red
-    Write-Host "        https://github.com/Retium-Org/validators-app" -ForegroundColor Red
+    Write-Host "        https://github.com/Retium-Org/external_validators" -ForegroundColor Red
     exit 1
 }
 

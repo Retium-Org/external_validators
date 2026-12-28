@@ -14,7 +14,7 @@ This guide explains how to completely reset the Retium Validator App back to a b
 | Location | Contents | Purpose |
 |----------|----------|---------|
 | `C:\Users\<YOU>\AppData\Roaming\RetiumValidator\` | config.json, identity/validator.sk, retium_node.exe (copy), genesis_validators.json (copy), data/, logs | Tauri app state - wizard progress, keypair, runtime databases |
-| `validators-app\data\` | storage/, suit_cache/, logs/, heartbeat | Leftover runtime data if node was run directly from the pack folder |
+| `external_validators\data\` | storage/, suit_cache/, logs/, heartbeat | Leftover runtime data if node was run directly from the pack folder |
 
 ---
 
@@ -52,10 +52,10 @@ If the node was ever run directly from the pack folder (via `start_validator.ps1
 
 ```powershell
 # PowerShell - adjust path if your pack is in a different location
-Remove-Item -Recurse -Force "C:\path\to\validators-app\data"
+Remove-Item -Recurse -Force "C:\path\to\external_validators\data"
 ```
 
-Or manually navigate to your `validators-app\` folder and delete the `data\` folder if it exists.
+Or manually navigate to your `external_validators\` folder and delete the `data\` folder if it exists.
 
 ### Step 4: Launch the App
 
@@ -63,7 +63,7 @@ Start the Validator App again. It will detect no config and start the wizard fro
 
 You will go through:
 1. **Welcome** - connectivity check to keeper network
-2. **Role** - pick Worker, Suit, or Keeper
+2. **Role** - pick Worker or Suit
 3. **Identity** - generate a new keypair (new wallet address)
 4. **Fund** - send RTM tokens to your new wallet address
 5. **Seat** - buy a seat for the new wallet, or transfer your free seat to it
@@ -97,6 +97,6 @@ If you want to keep your existing identity but re-run the wizard:
 ```
 1. Stop the node:          taskkill /IM retium_node.exe /F
 2. Delete app state:       Remove-Item -Recurse -Force "$env:APPDATA\RetiumValidator"
-3. Delete pack runtime:    Remove-Item -Recurse -Force "path\to\validators-app\data"
+3. Delete pack runtime:    Remove-Item -Recurse -Force "path\to\external_validators\data"
 4. Launch app:             Wizard starts from scratch
 ```

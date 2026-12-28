@@ -40,20 +40,20 @@ A node started with an old 32-byte `.sk` refuses to start and says to re-wrap it
 Get the latest `retium_node.exe` from the official Retium validators repository:
 
 ```
-https://github.com/Retium-Org/validators-app
+https://github.com/Retium-Org/external_validators
 ```
 
 Download or `git pull` to get the latest signed binary. Also grab `retium_sign.exe` and `retium_keygen.exe` if they were updated.
 
 If you previously cloned the repo:
 ```bash
-cd validators-app
+cd external_validators
 git pull
 ```
 
 If downloading fresh:
 ```bash
-git clone https://github.com/Retium-Org/validators-app.git
+git clone https://github.com/Retium-Org/external_validators.git
 ```
 
 ### Step 2: Stop Your Running Node
